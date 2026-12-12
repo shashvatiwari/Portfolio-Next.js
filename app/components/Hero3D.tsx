@@ -39,7 +39,7 @@ export default function PersonalProfile() {
   // Your personal data - update these with your actual information
   const personalData = {
     name: "SHASHVAT TIWARI",
-    title: "Full Stack Software Engineer",
+    title: "Software Engineer at Amazon",
     description: "A passionate Full-Stack Developer specializing in modern web technologies. I create scalable, performant applications with cutting-edge tech stacks and focus on delivering exceptional user experiences. With expertise in both frontend and backend development, I bring ideas to life through clean code and innovative solutions.",
     
     education: {
